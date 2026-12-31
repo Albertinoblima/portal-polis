@@ -234,6 +234,26 @@ export const WORDSEARCHES: WordSearchPuzzle[] = [
       "RESPONSABILIDADE",
     ],
   },
+  {
+    slug: "solidariedade",
+    date: "2026-12-31",
+    theme: "Solidariedade",
+    size: 16,
+    words: [
+      "SOLIDARIEDADE",
+      "EMPATIA",
+      "COMPANHEIRISMO",
+      "AJUDA",
+      "COLABORACAO",
+      "COMPAIXAO",
+      "GENEROSIDADE",
+      "RESPEITO",
+      "ALIANCA",
+      "APOIO",
+      "UNIAO",
+      "HUMANIDADE",
+    ],
+  },
 ];
 
 export interface WordSearchCell {
